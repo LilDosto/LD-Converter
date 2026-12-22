@@ -1,0 +1,57 @@
+[package]
+name = "ld-converter"
+version = "3.11.0"
+description = "Next-Gen High Performance Desktop Converter"
+authors = ["LilDosto"]
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "app_lib"
+crate-type = ["staticlib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
+
+[dependencies]
+tauri = { version = "2.12.5", features = ["tray-icon"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-updater = "2"
+tauri-plugin-process = "2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1", features = ["full"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "tiff", "ico", "gif", "avif"] }
+lopdf = "0.33"
+zip = { version = "2", default-features = false, features = ["deflate", "time"] }
+walkdir = "2"
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "5"
+rqrr = "0.8"
+printpdf = { version = "0.12.9", features = ["png", "jpeg", "gif"] }
+roxmltree = "0.21.2"
+quick-xml = "0.37"
+latex2mathml = "0.2"
+resvg = "0.44"
+tiny-skia = "0.11"
+flate2 = "1.1"
+crc32fast = "1.5"
+rayon = "1.10"
+sevenz-rust2 = "0.20"
+ttf-parser = "0.25.1"
+unicode-normalization = "0.1"
+webp = "0.3.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading", "Win32_Foundation", "Win32_Graphics_Gdi"] }
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Com", "Win32_System_Ole", "Win32_System_Variant", "Win32_Graphics_Imaging", "Win32_UI_Shell", "Data_Pdf", "Storage", "Storage_Streams"] }
+windows-core = "0.62"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+opt-level = 3
+codegen-units = 1
+panic = "abort"

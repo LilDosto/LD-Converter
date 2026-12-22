@@ -1,0 +1,62 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "LD Converter",
+  "version": "3.11.0",
+  "identifier": "com.lildosto.ldconverter",
+  "build": {
+    "frontendDist": "../dist-ui",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "LD Converter",
+        "width": 940,
+        "height": 640,
+        "minWidth": 780,
+        "minHeight": 540,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": false,
+        "transparent": true,
+        "shadow": true,
+        "dragDropEnabled": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../tools/ld_pdf_math_engine.exe": "tools/ld_pdf_math_engine.exe",
+      "../tools/cli_math_engine.py": "tools/cli_math_engine.py",
+      "../tools/MML2OMML.XSL": "tools/MML2OMML.XSL",
+      "../tools/unimathsymbols.txt": "tools/unimathsymbols.txt",
+      "../tools/cjxl.exe": "tools/cjxl.exe",
+      "../tools/djxl.exe": "tools/djxl.exe"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDAzNEUwNEE1OEFCNEU1NDQKUldSRTViU0twUVJPQSt5M2xPRDNPSGZENE9EOXM4NDcwd0RSamIwbFNGRGNoRmUvbm5CUWdiNFMK",
+      "endpoints": [
+        "https://ttmadethat.shop/updates/ld-converter/latest.json"
+      ]
+    }
+  }
+}

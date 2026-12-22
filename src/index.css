@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #38bdf8;
+  --color-accent: #818cf8;
+  --color-surface: #0d1420;
+  --color-surfaceHover: #141f30;
+}
+
+@layer base {
+  * {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  input, textarea {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(13, 20, 32, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(13, 20, 32, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Açık tema: koyu arayüzü renk olarak tersine çevirir.
+   ponytail: paleti CSS değişkenlerine taşımadan hızlı çözüm; kalıcı tema için renkleri değişkenleştir. */
+html[data-theme="light"] #root {
+  filter: invert(1) hue-rotate(180deg);
+  background: #ffffff;
+}
+
+.glass-panel-hover:hover {
+  background: rgba(20, 31, 48, 0.85);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.glow-border {
+  box-shadow: 0 0 20px -3px rgba(56, 189, 248, 0.2);
+}

@@ -1,0 +1,60 @@
+{
+  "name": "ld-converter",
+  "version": "3.11.0",
+  "description": "Fast, offline, multi-format Windows desktop file converter built with Tauri v2, Rust, and React 19",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LilDosto/LD-Converter.git"
+  },
+  "keywords": [
+    "file-converter",
+    "tauri",
+    "rust",
+    "react",
+    "pdf",
+    "docx",
+    "omml",
+    "ffmpeg",
+    "jxl",
+    "ocr",
+    "windows"
+  ],
+  "author": "LilDosto",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/LilDosto/LD-Converter/issues"
+  },
+  "homepage": "https://github.com/LilDosto/LD-Converter#readme",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/cli": "^2.12.4",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "autoprefixer": "^10.6.2",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.12.4",
+    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-process": "^2.4.0",
+    "@tauri-apps/plugin-updater": "^2.14.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.13.0",
+    "lucide-react": "^1.72.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.0",
+    "zustand": "^5.1.0"
+  }
+}

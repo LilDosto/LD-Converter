@@ -3,18 +3,30 @@
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
+*.log
 *.zip
 # Python PyInstaller artifacts
 build/
 dist/
 publish/
 *.spec
+!tools/ld_pdf_math_engine.spec
 *.docx
+!src-tauri/tests/fixtures_*.docx
 LD-Converter-*-Setup.exe
 tools/*.exe
+!tools/cjxl.exe
+!tools/djxl.exe
 publish/tools/*.exe
 temp_out/
 test_math.pdf
+web/converter/.selftest-tmp/
+converter_tmp/
+__pycache__/
+.pylibs/
+.piptmp/
+.selftest.log
+SHA256SUMS.txt
 
 # Visual Studio / Rider / VS Code caches
 .vs/
@@ -26,3 +38,34 @@ test_math.pdf
 *.sln.docstates
 TestResults/
 *.DotSettings.user
+
+# Keys & Updates
+.keys/
+dist-updates/
+dist-ui/
+node_modules/
+src-tauri/target/
+
+# Security, Local Server Scripts & Machine-Specific Config (NEVER commit)
+deploy/
+site/
+src-tauri/.cargo/config.toml
+src-tauri/WebView2Loader.dll
+tools/verify_release.py
+bağlan.bat
+*baglan*.bat
+ba*lan.bat
+publish.ps1
+publish.bat
+release.ps1
+.keys/
+*.key
+*.pem
+*.pfx
+*.p12
+*.sig
+.env
+.env.*
+!.env.example
+secrets.*
+config.local.*
