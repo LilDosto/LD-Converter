@@ -12,7 +12,7 @@
 [![Stack](https://img.shields.io/badge/Stack-Tauri%20v2%20%7C%20Rust%20%7C%20React%2019-orange?style=for-the-badge)](https://v2.tauri.app)
 [![Downloads](https://img.shields.io/github/downloads/LilDosto/LD-Converter/total?style=for-the-badge&color=8B5CF6)](https://github.com/LilDosto/LD-Converter/releases)
 
-[🌐 Website](https://ttmadethat.shop/ld-converter) • [🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [📦 Releases](https://github.com/LilDosto/LD-Converter/releases/latest) • [📋 Changelog](./CHANGELOG.md) • [🤝 Contributing](./CONTRIBUTING.md)
+[🌐 Website](https://ttmadethat.shop/ld-converter) • [🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [📦 Releases](https://github.com/LilDosto/LD-Converter/releases/latest) • [📋 Changelog](./CHANGELOG.md)
 
 </div>
 
@@ -55,9 +55,8 @@ LD-Converter/
 │   ├── cli_math_engine.py    # PyMuPDF + pdf2docx + OMML PDF/Denklem motoru
 │   ├── ld_pdf_math_engine.spec # PyInstaller paketleme spec dosyası
 │   ├── cjxl.exe / djxl.exe   # JPEG XL kodlayıcı / çözücü (BSD-3-Clause)
-│   ├── unimathsymbols.txt    # Unicode <-> LaTeX eşleme tablosu (LPPL)
-│   └── selftest_*.py         # PDF sınıflandırıcı ve OCR sıra testleri
-└── web/converter/            # Opsiyonel self-hosted FastAPI + Docker dönüştürme servisi
+│   └── unimathsymbols.txt    # Unicode <-> LaTeX eşleme tablosu (LPPL)
+└── LICENSE
 ```
 
 ### Kurulum ve Kullanım
@@ -89,13 +88,6 @@ npm run build
 cd src-tauri
 cargo clippy --all-targets -- -D warnings
 cargo test -- --test-threads=1
-```
-
-#### Opsiyonel Web API (`web/converter/`)
-Aynı dönüştürme motoru, Docker üzerinden self-hosted FastAPI servisi (`8011` portu) olarak da çalıştırılabilir:
-```bash
-docker build -t ld-converter-api ./web/converter
-docker run --rm -p 8011:8011 ld-converter-api
 ```
 
 ### Güvenlik ve Gizlilik
@@ -133,7 +125,6 @@ docker run --rm -p 8011:8011 ld-converter-api
 4. Drag and drop files/folders into the app or right-click them in Windows Explorer.
 
 #### Developers (Build from Source)
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for full setup details (including Windows paths containing spaces).
 
 ```powershell
 # 1. Build the PyMuPDF + pdf2docx PDF & Equation engine (gitignored due to GitHub's 100 MB limit)

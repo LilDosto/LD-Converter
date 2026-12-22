@@ -50,8 +50,13 @@ src-tauri/target/
 deploy/
 site/
 src-tauri/.cargo/config.toml
+src-tauri/comctl6.manifest
+src-tauri/comctl6.rc
+src-tauri/gen/
 src-tauri/WebView2Loader.dll
 tools/verify_release.py
+tools/selftest_*.py
+web/
 bağlan.bat
 *baglan*.bat
 ba*lan.bat

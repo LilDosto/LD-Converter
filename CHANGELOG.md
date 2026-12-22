@@ -8,7 +8,6 @@ All notable changes to **LD Converter** are documented in this file.
 - **Desktop Quality & Reliability Audit (12 critical/medium fixes):** Hardened media, PDF, office document, archive, and engine-resolver pipelines against silent errors and edge cases.
 - **Media Quality Pack:** Preserved EXIF stripping consistency, enforced `yuv420p` + `faststart` for maximum MP4 player compatibility, upgraded default audio output to 192 kbps, and added proper MIME handling for ZIP outputs.
 - **PDF & OCR Enhancements:** Added encrypted PDF handling, configurable 150 / 300 / 600 DPI PDF rendering, and automatic Tesseract OCR (`tur+eng`) for scanned pages in both desktop and web engines.
-- **Self-Hosted Web API (`web/converter/`):** Optional FastAPI + Docker service with FIFO job queue, rate limiting, and full parity with desktop engine profiles.
 - **Public Repository Reorganization:** Migrated public GitHub repository from legacy .NET `v2.0.0` to the Tauri v2 + Rust + React 19 architecture with portable `build.rs`, refreshed bilingual docs, and sanitized `.gitignore`.
 
 ## [3.10.3] - 2026-11-26
