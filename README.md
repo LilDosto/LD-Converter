@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./public/logo.png" alt="LD Converter Logo" width="96" />
+
 # LD Converter
 
 **Hızlı, çevrimdışı ve çok formatlı masaüstü dosya dönüştürücü • Fast, offline, multi-format desktop file converter**
@@ -10,7 +12,7 @@
 [![Stack](https://img.shields.io/badge/Stack-Tauri%20v2%20%7C%20Rust%20%7C%20React%2019-orange?style=for-the-badge)](https://v2.tauri.app)
 [![Downloads](https://img.shields.io/github/downloads/LilDosto/LD-Converter/total?style=for-the-badge&color=8B5CF6)](https://github.com/LilDosto/LD-Converter/releases)
 
-[🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [📦 Releases](https://github.com/LilDosto/LD-Converter/releases/latest) • [📋 Changelog](./CHANGELOG.md) • [🤝 Contributing](./CONTRIBUTING.md)
+[🌐 Website](https://ttmadethat.shop/ld-converter) • [🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [📦 Releases](https://github.com/LilDosto/LD-Converter/releases/latest) • [📋 Changelog](./CHANGELOG.md) • [🤝 Contributing](./CONTRIBUTING.md)
 
 </div>
 
